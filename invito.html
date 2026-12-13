@@ -1,0 +1,60 @@
+
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>21° Compleanno di Viola</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body { margin: 0; min-height: 100%; background: #241034; }
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 16px;
+      font-family: Arial, sans-serif;
+    }
+    main { width: 100%; }
+    .invite {
+      position: relative;
+      width: min(100%, 520px);
+      margin: 0 auto;
+      line-height: 0;
+      box-shadow: 0 12px 50px #0008;
+    }
+    .invite img { display: block; width: 100%; height: auto; }
+    .location {
+      position: absolute;
+      left: 22%; top: 79%; width: 57%; height: 5.7%;
+      display: flex; align-items: center; justify-content: center;
+      color: #fff; text-decoration: none;
+      font-size: clamp(10px, 2.7vw, 15px); font-weight: 700;
+      letter-spacing: .02em; text-align: center; line-height: 1.1;
+      padding: 4px;
+      border: 2px solid #fff9; border-radius: 999px;
+      background: linear-gradient(135deg, #a65be9dd, #7130b6ee);
+      box-shadow: 0 0 15px #fff, 0 0 26px #b66cff;
+    }
+    .location:focus-visible { outline: 3px solid white; outline-offset: 4px; }
+    .hint {
+      color: #f5eaff; text-align: center; font-size: 13px;
+      line-height: 1.4; margin: 12px auto 0; max-width: 520px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="invite">
+      <img src="invito-viola.png" alt="Invito al 21° compleanno di Viola">
+      <a class="location"
+         href="https://maps.app.goo.gl/8xQ3cjD7VWpTNxCp9"
+         target="_blank" rel="noopener">
+        CLICCA QUI PER LA LOCATION
+      </a>
+    </div>
+    <p class="hint">Tocca il pulsante viola per aprire la posizione su Google Maps. 💜</p>
+  </main>
+</body>
+</html>
