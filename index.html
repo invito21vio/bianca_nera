@@ -5,56 +5,103 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>21° Compleanno di Viola</title>
+
   <style>
-    * { box-sizing: border-box; }
-    html, body { margin: 0; min-height: 100%; background: #241034; }
+    * {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      min-height: 100%;
+      background: #f5efdf;
+    }
+
     body {
       display: flex;
       justify-content: center;
       align-items: center;
       min-height: 100vh;
       padding: 16px;
-      font-family: Arial, sans-serif;
+      font-family: Georgia, serif;
     }
-    main { width: 100%; }
+
+    main {
+      width: 100%;
+    }
+
     .invite {
       position: relative;
       width: min(100%, 520px);
       margin: 0 auto;
       line-height: 0;
-      box-shadow: 0 12px 50px #0008;
+      box-shadow: 0 12px 40px #5c593522;
+      border-radius: 3px;
+      overflow: hidden;
     }
-    .invite img { display: block; width: 100%; height: auto; }
+
+    .invite img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    /* Area trasparente sopra il pulsante nell'immagine */
     .location {
       position: absolute;
-      left: 22%; top: 79%; width: 57%; height: 5.7%;
-      display: flex; align-items: center; justify-content: center;
-      color: #fff; text-decoration: none;
-      font-size: clamp(10px, 2.7vw, 15px); font-weight: 700;
-      letter-spacing: .02em; text-align: center; line-height: 1.1;
-      padding: 4px;
-      border: 2px solid #fff9; border-radius: 999px;
-      background: linear-gradient(135deg, #a65be9dd, #7130b6ee);
-      box-shadow: 0 0 15px #fff, 0 0 26px #b66cff;
+      left: 18.2%;
+      top: 75.1%;
+      width: 63.6%;
+      height: 6.7%;
+      display: block;
+      border-radius: 999px;
+      text-decoration: none;
+      cursor: pointer;
+      background: transparent;
     }
-    .location:focus-visible { outline: 3px solid white; outline-offset: 4px; }
+
+    .location:focus-visible {
+      outline: 3px solid #71805a;
+      outline-offset: 3px;
+    }
+
     .hint {
-      color: #f5eaff; text-align: center; font-size: 13px;
-      line-height: 1.4; margin: 12px auto 0; max-width: 520px;
+      color: #596b43;
+      text-align: center;
+      font-size: 13px;
+      line-height: 1.5;
+      margin: 12px auto 0;
+      max-width: 520px;
     }
+
   </style>
 </head>
+
 <body>
   <main>
+
     <div class="invite">
-      <img src="invito-viola.png" alt="Invito al 21° compleanno di Viola">
-      <a class="location"
-         href="https://maps.app.goo.gl/8xQ3cjD7VWpTNxCp9"
-         target="_blank" rel="noopener">
-        CLICCA QUI PER LA LOCATION
-      </a>
+
+      <img
+        src="invito-viola.png"
+        alt="Invito al 21° compleanno di Viola, decorato con girasoli e dettagli verde salvia"
+      >
+
+      <a
+        class="location"
+        href="https://maps.app.goo.gl/8xQ3cjD7VWpTNxCp9"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Apri la posizione della festa su Google Maps"
+        title="Apri la posizione su Google Maps"
+      ></a>
+
     </div>
-    <p class="hint">Tocca il pulsante viola per aprire la posizione su Google Maps. 💜</p>
+
+    <p class="hint">
+      Tocca il pulsante per scoprire la location su Google Maps. 🌻
+    </p>
+
   </main>
 </body>
 </html>
